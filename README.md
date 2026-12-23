@@ -1,6 +1,6 @@
 # Misión Luna
 
-Presentación interactiva sobre la Luna para Antonio De Oña Vidao, 5.º A del Colegio Compañía de María de Almería.
+Presentación interactiva sobre la Luna para Antonio, 5.º A del Colegio Compañía de María de Almería.
 
 ## Abrir
 
